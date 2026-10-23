@@ -75,6 +75,8 @@ git config --global user.name "Yifan Zong"
 bash "$script_dir/ripgrep/install.sh"
 
 uv tool install --upgrade git+https://github.com/neuralmagic/vllm-envs.git
+install -D -m 0644 "$script_dir/vllm-envs/config.toml" \
+  "$HOME/.cache/vllm-envs/config.toml"
 
 bash "$script_dir/vllm/install.sh"
 
