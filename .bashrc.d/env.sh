@@ -62,6 +62,4 @@ fi
 #----------------------------------#
 # Cache directories
 #----------------------------------#
-export CACHE_ROOT="$HOME/.cache" # TODO: Change it here
-export CACHE_DIR="$CACHE_ROOT/yzong-rh/" 
-export HF_HUB_CACHE="$CACHE_ROOT/hub_cache/"
+export HF_HUB_CACHE="$HOME/.cache/hub_cache/"

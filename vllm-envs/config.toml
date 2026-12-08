@@ -1,3 +1,9 @@
+[cache]
+max_size_gb = 50
+
+[core]
+platform = "cuda"
+
 [venv]
 vllm_extras = false
 allow_local_build = false

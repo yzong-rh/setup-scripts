@@ -5,6 +5,7 @@ set -euo pipefail
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 nvim_config_src="$script_dir/.config/nvim"
 vllm_nvim_src="$script_dir/vllm/.nvim.lua"
+bashrc_snippet="$script_dir/bashrc.d/nvim.sh"
 
 bin_dir="$HOME/.local/bin"
 bin_path="$bin_dir/nvim"
@@ -29,6 +30,9 @@ ln -sfn "$nvim_install_dir/bin/nvim" "$bin_path"
 
 mkdir -p "$HOME/.config"
 cp -a "$nvim_config_src" "$HOME/.config/"
+
+mkdir -p "$HOME/.bashrc.d"
+install -m 0644 "$bashrc_snippet" "$HOME/.bashrc.d/nvim.sh"
 
 if [[ -d "$HOME/vllm" ]]; then
   install -m 0644 "$vllm_nvim_src" "$HOME/vllm/.nvim.lua"
