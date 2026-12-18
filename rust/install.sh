@@ -4,12 +4,9 @@ set -euo pipefail
 
 vllm_dir="$HOME/vllm"
 
-export CARGO_HOME="$HOME/.local"
-export PATH="$CARGO_HOME/bin:$PATH"
+export PATH="$HOME/.cargo/bin:$PATH"
 
-mkdir -p "$CARGO_HOME"
-
-if [[ ! -x "$CARGO_HOME/bin/rustup" ]]; then
+if [[ ! -x "$HOME/.cargo/bin/rustup" ]]; then
   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
     | sh -s -- -y --no-modify-path --profile minimal --default-toolchain none
 fi
