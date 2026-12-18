@@ -62,4 +62,4 @@ fi
 #----------------------------------#
 # Cache directories
 #----------------------------------#
-export HF_HUB_CACHE="$HOME/.cache/hub_cache/"
+# export HF_HUB_CACHE="$HOME/.cache/hub_cache"
